@@ -1,0 +1,11 @@
+.git
+.settings
+.project
+.classpath
+.idea
+.vscode
+src/test
+mvnw
+mvnw.cmd
+README*
+HELP.md

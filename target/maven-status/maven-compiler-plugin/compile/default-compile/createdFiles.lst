@@ -1,0 +1,12 @@
+com\takehome\server\service\UserTouchService.class
+com\takehome\server\util\EmailUtils.class
+com\takehome\server\entity\UserEntity.class
+com\takehome\server\bonus\UdpBonusListener$MalformedPacketException.class
+com\takehome\server\bonus\UdpBonusListener$ParsedMessage.class
+com\takehome\server\service\UdpBroadcastService.class
+com\takehome\server\client\MtlsPatchClient.class
+com\takehome\server\controller\PatchController.class
+com\takehome\server\repo\UserRepository.class
+com\takehome\server\TakehomeServerApplication.class
+com\takehome\server\bonus\UdpBonusListener.class
+com\takehome\server\util\CertUtils.class

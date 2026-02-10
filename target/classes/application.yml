@@ -1,0 +1,36 @@
+server:
+  port: 8443
+  ssl:
+    enabled: true
+    key-store: classpath:tls/server-keystore.p12
+    key-store-password: changeit
+    key-store-type: PKCS12
+    key-alias: server
+    trust-store: classpath:tls/server-truststore.p12
+    trust-store-password: changeit
+    trust-store-type: PKCS12
+    client-auth: need
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/takehome
+    username: takehome
+    password: takehome
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    open-in-view: false
+
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      continue-on-error: false
+
+logging:
+  level:
+    org.springframework.jdbc.datasource.init: INFO
+    org.hibernate.SQL: DEBUG
